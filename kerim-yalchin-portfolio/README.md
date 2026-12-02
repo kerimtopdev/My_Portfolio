@@ -29,3 +29,7 @@ npm run build
 ```
 
 The static website is generated in `out/`. Serve that directory using a static web server. The included GitHub Pages workflow sets the base path using the Pages configuration. For manual deployment to a subdirectory, set `$env:NEXT_PUBLIC_BASE_PATH = '/your-repository'` before building. Leave it unset for a root-domain deployment.
+
+## UI refresh
+
+The portfolio uses a responsive, mint-accented dark design, a conceptual SVG backend architecture diagram, career metric panels, engineering work cards and an experience timeline. Navigation and downloads remain compatible with the static GitHub Pages export. No new dependencies are required. The diagram is illustrative, not a claim about a particular employer's infrastructure.
